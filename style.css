@@ -1,0 +1,888 @@
+/* ================= RESET & BASE ================= */
+/* Réinitialisation des styles par défaut */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Styles de base pour le corps de la page */
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f5f5f5;
+  color: #333;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* Styles de base pour les liens */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Conteneur principal */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ================= EN-TÊTE FIXE ================= */
+header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  background: rgba(31, 62, 91, 0.95);
+  box-shadow: 0 2px 8px rgba(189, 11, 11, 0.15);
+  transition: background 0.3s ease;
+  padding: 15px 0; /* <-- réduit pour une barre plus fine */
+}
+
+/* ================= Espacement sous le menu ================= */
+body {
+  padding-top: 80px; /* <-- correspond à la vraie hauteur du header */
+}
+
+
+
+/* ================= MENU FIXE HORIZONTAL ================= */
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* <-- Ça aligne à droite */
+  padding: 0 30px; /* (optionnel) espace à droite */
+}
+
+.main-nav {
+  width: auto;
+  display: flex;
+  justify-content: flex-start; /* <-- change flex-end en flex-start */
+  flex-wrap: nowrap;
+  font-size: 0.9rem;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  align-items: center;
+}
+
+.nav-list li {
+  margin-right: 15px; /* espace réduit */
+}
+
+.nav-list li a {
+  font-size: 0.95rem; /* taille plus petite */
+  font-weight: 500;
+  color: #ecf0f1;
+  padding: 6px 12px; /* padding réduit */
+  border-radius: 4px;
+  transition: background 0.3s, color 0.3s;
+}
+
+
+.nav-list li a:hover,
+.nav-list li a.active {
+  background: #f39c12;
+  color: #fff;
+}
+
+/* ================= Espacement sous le menu ================= */
+/* Supprime l’espace sous le menu */
+body {
+  padding-top: 0 !important;
+}
+
+/* Remonte la vidéo sous le header */
+.hero {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+
+
+/* ================= SECTION HERO ================= */
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.video-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+#bg-video {
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(44, 62, 80, 0.6);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  color: #ecf0f1;
+  padding: 0 20px;
+  animation: fadeIn 1.5s ease-out;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 1.25rem;
+  margin-bottom: 30px;
+}
+
+.btn-primary {
+  background: #f39c12;
+  color: #fff;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.btn-primary:hover {
+  background: #e67e22;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= SECTION QUI SUIS-JE ? ================= */
+.about {
+  background-color: #faf8f900;
+  padding: 50px 0;
+  padding-left: 80px;   /* Décale la section vers la droite sur ordinateur */
+}
+
+/* Conteneur principal */
+.about .container {
+  width: 80%;
+  margin: auto;
+}
+
+/* Titre */
+.about .title {
+  text-align: center;
+  font-size: 2.7em;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+/* Zone image + texte */
+.about-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.image-container {
+  width: 350px;
+  height: 500px;
+  border-radius: 9px;
+  overflow: hidden;
+  box-shadow: 5px 5px 20px rgba(0,0,0,0.25);
+  flex-shrink: 0;
+
+  /* 👉 Ajuste ici */
+  margin-left: -150px;   /* droite */
+  margin-top: 10px;   /* en haut */
+}
+
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Texte à droite */
+.about-text {
+  max-width: 600px;
+  font-size: 1.25em;    /* Police un peu plus grande */
+  text-align: justify;
+  line-height: 1.6;
+}
+
+/* Liste des outils */
+.tools-list {
+  list-style-type: none;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.tools-list li {
+  display: flex;
+  align-items: center;
+}
+
+.tool-icon {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.tool-icon:hover {
+  transform: scale(1.1);
+  filter: brightness(1.15);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 850px) {
+
+  /* On recentre tout sur mobile */
+  .about {
+    padding-left: 0;
+  }
+
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-text {
+    text-align: center;
+  }
+}
+
+
+
+/* ================= SECTION PARCOURS ================= */
+.parcours {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 120px 40px 40px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin-top: 120px;
+}
+
+.parcours h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 700;
+  margin-top: 0;
+}
+
+.timeline {
+  position: relative;
+  padding-left: 20px;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 10px;
+  top: 0;
+  width: 4px;
+  height: 100%;
+  background: #2c3e50;
+}
+
+.timeline-item {
+  position: relative;
+  padding: 20px;
+  background: #f5f5f5;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -10px;
+  top: 20px;
+  width: 20px;
+  height: 20px;
+  background: #f39c12;
+  border-radius: 50%;
+  border: 4px solid #fff;
+}
+
+.timeline-item h3 {
+  font-size: 1.5rem;
+  color: #2c3e50;
+  margin-bottom: 5px;
+}
+
+.timeline-item p {
+  font-size: 1rem;
+  color: #555;
+}
+
+.timeline-item span {
+  font-size: 0.9rem;
+  font-style: italic;
+  color: #777;
+}
+
+/* ================= SECTION EXPÉRIENCES PROFESSIONNELLES ================= */
+.experiences {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 120px 40px 40px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin-top: 120px;
+}
+
+.experiences h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 700;
+  margin-top: 0;
+}
+
+/* ================= SECTION PORTFOLIO ================= */
+.portfolio {
+  background-color: #f9f9f9;
+  padding: 80px 0;
+}
+
+.portfolio .title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+.portfolio .subtitle {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 colonnes par ligne */
+  gap: 30px; /* Espace entre les projets */
+  padding: 0 20px;
+}
+
+.portfolio-item {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portfolio-item.hidden {
+  display: none; /* Masquer les projets supplémentaires par défaut */
+}
+
+.portfolio-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.portfolio-image {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.portfolio-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.portfolio-item:hover .portfolio-image img {
+  transform: scale(1.1);
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(44, 62, 80, 0.8);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.portfolio-item:hover .overlay {
+  opacity: 1;
+}
+
+.overlay h3 {
+  font-size: 1.5rem;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.overlay p {
+  font-size: 1rem;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.btn-portfolio {
+  background: #f39c12;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+
+.btn-portfolio:hover {
+  background: #e67e22;
+}
+
+.portfolio-content {
+  padding: 20px;
+}
+
+.portfolio-content .description {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.portfolio-content .author {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.portfolio-content .date {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+#voir-plus {
+  display: block;
+  margin: 30px auto 0;
+  background: #2c3e50;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#voir-plus:hover {
+  background: #1a2533;
+}
+
+@media (max-width: 1024px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 colonnes sur les tablettes */
+  }
+}
+
+@media (max-width: 768px) {
+  .portfolio-grid {
+    grid-template-columns: 1fr; /* 1 colonne sur les mobiles */
+  }
+}
+
+/* ================= SECTION CONTACT ================= */
+.section-contact {
+  background-color: #f9f9f9;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.section-contact h2 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 40px;
+}
+
+.section-contact h2 strong {
+  color: #f39c12;
+}
+
+.container-form {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.form-bloc {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-groupe {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.form-groupe label {
+  display: block;
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.form-groupe input[type="text"],
+.form-groupe textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  transition: border-color 0.3s ease;
+}
+
+.form-groupe input[type="text"]:focus,
+.form-groupe textarea:focus {
+  border-color: #f39c12;
+  outline: none;
+}
+
+.form-groupe textarea {
+  height: 150px;
+  resize: vertical;
+}
+
+.button-sub {
+  background: #f39c12;
+  color: #fff;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.button-sub:hover {
+  background: #e67e22;
+}
+
+/* ================= LIGHTBOX POUR LES PDF ================= */
+.lightbox {
+  display: none; /* Masquée par défaut */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8); /* Arrière-plan sombre */
+  z-index: 1000; /* Au-dessus de tout */
+  justify-content: center;
+  align-items: center;
+}
+
+.lightbox-content {
+  background: #fff;
+  border-radius: 4px;
+  width: 90%;
+  max-width: 800px;
+  padding: 20px;
+  position: relative;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 24px;
+  cursor: pointer;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.close-btn:hover {
+  color: #000;
+}
+
+#pdf-frame {
+  width: 100%;
+  height: 500px; /* Ajustez la hauteur selon vos besoins */
+  border: none;
+  border-radius: 10px;
+}
+
+/* ================= FOOTER ================= */
+footer .container {
+  text-align: center;
+}
+
+/* ================= SECTION COMPÉTENCES ================= */
+.competences {
+  background: #f8f9fa;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.competences .title {
+  font-size: 32px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.competences .subtitle {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+/* Grille de compétences */
+.competences-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Carte de compétence */
+.competence-item {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 280px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.competence-item:hover {
+  transform: scale(1.05);
+}
+
+/* Icônes */
+.competence-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80px;
+  margin-bottom: 15px;
+}
+
+.competence-icon img {
+  max-height: 60px;
+  max-width: 100%;
+}
+
+/* Titres */
+.competence-item h3 {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Texte */
+.competence-item p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+/* Barre de progression */
+.progress-bar {
+  width: 100%;
+  background: #e0e0e0;
+  border-radius: 10px;
+  height: 10px;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.progress {
+  height: 100%;
+  border-radius: 10px;
+  background: #007bff;
+  transition: width 0.5s ease-in-out;
+}
+
+/* Pourcentage */
+.competence-item span {
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+}
+/* ================= LOGO ================= */
+.logo {
+  position: relative;
+  font-family: "Poppins", sans-serif;
+  font-size: 32px; /* adapté à la barre de navigation */
+  font-weight: bold;
+  margin-right: auto; /* pousse le menu vers la droite */
+  display: flex;
+  align-items: center;
+}
+
+
+
+/* ================= EN-TÊTE FIXE ================= */
+header {
+  width: 100%;
+  position: fixed; /* Toujours fixe */
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  background: rgba(31, 62, 91, 0.95);
+  box-shadow: 0 2px 8px rgba(189, 11, 11, 0.15);
+  transition: background 0.3s ease;
+  padding: 15px 0;
+}
+
+/* Supprimez ces classes inutiles */
+.static-nav,
+.static-nav-body,
+.about-with-static-nav {
+  /* Ces classes ne sont plus nécessaires */
+}
+
+/* ================= CONTACT ================= */
+.contact-section {
+  padding: 80px 0;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+
+.section-title {
+  font-size: 2.8rem;
+  font-weight: 900;
+  margin-bottom: 15px;
+}
+
+.section-subtitle {
+  font-size: 1.2rem;
+  color: #5a5a5a;
+  margin-bottom: 60px;
+}
+
+/* Icônes de contact */
+.contact-icons {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  flex-wrap: wrap;
+  margin-bottom: 60px;
+}
+
+.contact-icons img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: 0.25s ease;
+}
+
+.contact-icons img:hover {
+  transform: scale(1.08);
+}
+
+/* ========== FOOTER ========== */
+.footer {
+  background-color: #000534;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 50px 20px;
+  text-align: center;
+  flex-wrap: wrap;
+}
+
+.footer-col h3 {
+  margin-bottom: 10px;
+  font-size: 1.4rem;
+}
+
+.footer-col p {
+  margin: 0;
+}
+
+/* Icônes follow */
+.footer-socials img {
+  width: 26px;
+  height: 26px;
+  margin-left: 7px;
+  transition: 0.25s ease;
+}
+
+.footer-socials img:hover {
+  transform: scale(1.2);
+}
+
+/* Responsive */
+@media(max-width: 800px) {
+  .contact-icons {
+      gap: 40px;
+  }
+
+  .footer {
+      flex-direction: column;
+      gap: 30px;
+  }
+}

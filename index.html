@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- Définition du type de document et de la langue -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Djiby Diallo</title>
+  <!-- Liens vers les polices Google Fonts et Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <!-- Lien vers la feuille de style personnalisée -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <!-- En-tête du site -->
+  <header>
+    <div class="header-container">
+      <!-- Logo perso -->
+      <div class="logo">
+        <img src="image/monlogo.svg" alt="Logo Djiby">
+      </div>
+      
+
+      <!-- Navigation principale -->
+      <nav class="main-nav">
+        <ul class="nav-list">
+          <li><a href="#home">ACCUEIL</a></li>
+          <li><a href="#portfolio">PORTFOLIO</a></li>
+          <li><a href="#contact">CONTACT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>  
+
+</body>
+</html>
+
+
+
+  <!-- Section principale avec la vidéo en arrière-plan -->
+  <div class="main-container">
+    <main>
+      <section id="home" class="hero">
+        <!-- Vidéo en arrière-plan -->
+        <div class="video-background">
+          <video autoplay muted loop id="bg-video">
+            <source src="image/Globe terrestre - rotation , Earth space.mp4" type="video/mp4">
+          </video>
+        </div>
+        <!-- Overlay pour améliorer la lisibilité du texte sur la vidéo -->
+        <div class="hero-overlay"></div>
+        <!-- Contenu principal de la section Hero -->
+        <div class="hero-content">
+          <h1>Djiby DIALLO</h1>
+          <p>Géomaticien | Cartographe | Spécialiste SIG</p>
+          <!-- Bouton pour télécharger le CV -->
+          <a href="image/CV_Djiby_Diallo.pdf" download="CV_Djiby_Diallo.pdf" class="btn-primary">Télécharger mon CV</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Section "Qui suis-je ?" -->
+  <section id="qui-suis-je" class="about">
+    <div class="container">
+      <h2 class="title">Qui suis-je ?</h2>
+      <div class="about-content">
+        <!-- Image de profil -->
+        <div class="image-container">
+          <img src="image/Photo.profil1.png" alt="Djiby">
+        </div>
+        <!-- Texte de présentation -->
+        <div class="about-text">
+          <p>Je suis Djiby, étudiant en géomatique passionné par l’analyse et la visualisation des données spatiales.</p>
+          <p>Fort de mon parcours académique et de mes premières expériences professionnelles, j’ai développé des compétences en SIG, cartographie, gestion de bases de données géographiques et traitement spatial.</p>
+          <p>Curieux, rigoureux et motivé, j’aime relever de nouveaux défis et contribuer à des projets liés à l’aménagement du territoire, à l’environnement ou à l’analyse spatiale.</p>
+          <p>Les outils que j’utilise sont principalement :</p>
+          <br> <!-- Espacement -->
+          <!-- Liste des outils utilisés -->
+          <ul class="tools-list">
+            <li><img src="image/python-logo.png" alt="Python" class="tool-icon"> Python</li>
+            <li><img src="image/qgis-logo.png" alt="QGIS" class="tool-icon"> QGIS</li>
+            <li><img src="image/arcgis-logo.png" alt="ArcGIS" class="tool-icon"> ArcGIS</li>
+            <li><img src="image/r-logo.png" alt="R" class="tool-icon"> R</li>
+            <li><img src="image/sql-logo.png" alt="SQL" class="tool-icon"> SQL</li>
+            <li><img src="image/excel-logo.png" alt="Excel" class="tool-icon"> Excel</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section "Parcours" -->
+  <section id="parcours" class="parcours">
+    <h2>FORMATION</h2>
+    <div class="timeline">
+      <!-- Élément 1 du parcours -->
+      <div class="timeline-item">
+        <h3>Université Jean Jaurès</h3>
+        <p>Toulouse, Occitanie</p>
+        <p>Master SIGMA - 2024 – 2026</p>
+        <p>Avec un centrage 100% géomatique, le Master SIGMA a pour objectif de former aux métiers de l’environnement et de l’aménagement impliquant la maîtrise de concepts, méthodes et techniques liés à la gestion de l’information géographique : conduite de projets, gestion de ressources, aide à la décision, expertise.</p>
+      </div>
+      <!-- Élément 2 du parcours -->
+      <div class="timeline-item">
+        <h3>Le Mans Université</h3>
+        <p>Le Mans, Sarthe</p>
+        <p>Master Méthodes, outils de suivi pour l’aménagement et l’environnement - Mention bien - 2023-2024</p>
+        <p>Ce master est co-accrédité avec l'école supérieure des ingénieurs géomètres topographes a pour objectif de former des professionnels capables de comprendre, d’analyser et résoudre des problématiques en matière d’aménagement, urbanisme et d’environnement. Il vise à donner aux étudiants une double compétence en acquisition et traitement d’information et en aménagement, urbanisme et environnement.</p>
+      </div>
+      <!-- Élément 3 du parcours -->
+      <div class="timeline-item">
+        <h3>Université Rennes 2</h3>
+        <p>Rennes, Bretagne</p>
+        <p>Licence en géographie et aménagement du territoire - Mention bien - 2021-2023</p>
+        <p>Acquisition de connaissances en géographie physique, glaciaire, humaine ainsi qu’en géopolitique. Apprentissage des bases à la cartographie assistée par ordinateur, aux bases de données géographiques ainsi qu’au traitement des données statistiques.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section "Expériences" -->
+<section id="experiences-professionnelles" class="experiences">
+  <h2>EXPÉRIENCES<br>PROJETS UNIVERSITAIRES & PROFESSIONNELS</h2>
+
+  <div class="timeline">
+
+    <!-- Expérience ENEDIS -->
+    <div class="timeline-item">
+      <h3>Alternance en géomatique</h3>
+      <p><strong>Septembre 2024 - Septembre 2026</strong></p>
+      <p>Enedis – Mérignac</p>
+      <p>
+        Maintenance et mise à jour des bases de données géographiques, production 
+        de cartographies thématiques et support technique au sein de l’agence Enedis.
+      </p>
+    </div>
+
+    <!-- Projet Ariège -->
+    <div class="timeline-item">
+      <h3>Projet universitaire – Analyse de terrain en Ariège</h3>
+      <p><strong>Université Jean Jaurès | Septembre - Décembre 2024</strong></p>
+      <p>
+        Analyse des modes de déplacement (marche, bus) et calculs d’isochrones.  
+        Réalisation d’analyses de covisibilité, traitements hydrographiques et occupation du sol, 
+        exploitation de données GPS terrain et rédaction d’un rapport complet d’analyse spatiale.
+      </p>
+    </div>
+
+    <!-- Stage Sarthe -->
+    <div class="timeline-item">
+      <h3>Stage en géomatique – Analyse du logement étudiant en Sarthe</h3>
+      <p><strong>Avril - Juillet 2024</strong></p>
+      <p>Département de la Sarthe – Le Mans</p>
+      <p>
+        Étude de la localisation, des flux et de l’accessibilité des logements étudiants 
+        via SIG, exploitation de bases de données territoriales et production de cartes thématiques.
+      </p>
+    </div>
+
+    <!-- Projet Parc Normandie Maine -->
+    <div class="timeline-item">
+      <h3>Projet universitaire – Diagnostic de la forêt du Parc Normandie Maine</h3>
+      <p><strong>Université du Mans | Septembre 2023 - Mars 2024</strong></p>
+      <p>
+        Contribution à l’Observatoire de la Forêt : analyses spatiales multi-sources 
+        (BD Forêt, MNT, données territoriales), production d’indicateurs environnementaux, 
+        cartographies de suivi et bilan d’aide à la décision pour la gestion forestière.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Section "Compétences" -->
+  <section id="competences" class="competences">
+    <div class="container">
+      <h2 class="title">Mes Compétences</h2>
+      <p class="subtitle">Découvrez mes compétences en géomatique et en analyse spatiale</p>
+      <div class="competences-grid">
+        <!-- Compétence 1 : QGIS -->
+        <div class="competence-item">
+          <div class="competence-icon">
+            <img src="image/qgis-logo.png" alt="QGIS">
+          </div>
+          <h3>QGIS</h3>
+          <p>Maîtrise avancée de QGIS pour la création de cartes, l'analyse spatiale et la gestion de données géographiques</p>
+          <div class="progress-bar">
+            <div class="progress" style="width: 90%;"></div>
+          </div>
+          <span>90%</span>
+        </div>
+
+        <!-- Compétence 2 : ArcGIS -->
+        <div class="competence-item">
+          <div class="competence-icon">
+            <img src="image/arcgis-logo.png" alt="ArcGIS">
+          </div>
+          <h3>ArcGIS Pro / Online</h3>
+          <p>Expérience dans l'utilisation d'ArcGIS pour la cartographie web, l'analyse spatiale et la gestion de projets géomatiques</p>
+          <div class="progress-bar">
+            <div class="progress" style="width: 85%;"></div>
+          </div>
+          <span>85%</span>
+        </div>
+
+        <!-- Compétence 3 : Python -->
+        <div class="competence-item">
+          <div class="competence-icon">
+            <img src="image/python-logo.png" alt="Python">
+          </div>
+          <h3>Géo-traitements Python</h3>
+          <p>Utilisation de Python pour automatiser les traitements géomatiques, analyser des données spatiales et développer des scripts</p>
+          <div class="progress-bar">
+            <div class="progress" style="width: 80%;"></div>
+          </div>
+          <span>80%</span>
+        </div>
+
+        <!-- Compétence 4 : FME -->
+        <div class="competence-item">
+          <div class="competence-icon">
+            <img src="image/fme.png" alt="FME">
+          </div>
+          <h3>FME</h3>
+          <p>Traitement, conversion, intégration, automatisation et visualisation de données géospatiales pour applications SIG et web interactives</p>
+          <div class="progress-bar">
+            <div class="progress" style="width: 75%;"></div>
+          </div>
+          <span>75%</span>
+        </div>
+
+        <!-- Compétence 5 : PostgreSQL / PostGIS -->
+        <div class="competence-item">
+          <div class="competence-icon">
+            <img src="image/Postgresql_elephant.svg.png" alt="PostgreSQL">
+          </div>
+          <h3>PostgreSQL / PostGIS</h3>
+          <p>Gestion de bases de données spatiales avec PostGIS pour stocker, interroger et analyser des données géographiques</p>
+          <div class="progress-bar">
+            <div class="progress" style="width: 70%;"></div>
+          </div>
+          <span>70%</span>
+        </div>
+
+        <!-- Compétence 6 : R -->
+        <div class="competence-item">
+          <div class="competence-icon">
+            <img src="image/R.png" alt="R studio">
+          </div>
+          <h3>R studio</h3>
+          <p>Analyse, traitement, visualisation, modélisation et manipulation de données pour statistiques, SIG et data science</p>
+          <div class="progress-bar">
+            <div class="progress" style="width: 90%;"></div>
+          </div>
+          <span>90%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section "Portfolio" -->
+  <section id="portfolio" class="portfolio">
+    <div class="container">
+      <h2 class="title">Portfolio</h2>
+      <p class="subtitle">Découvrez mes projets récents</p>
+      <div class="portfolio-grid">
+        <!-- Projet 1 -->
+        <div class="portfolio-item">
+          <div class="portfolio-image">
+            <img src="image/Chantier-école.png" alt="Observatoire de la forêt">
+            <div class="overlay">
+              <h3>Parc Normandie - Maine</h3>
+              <p>Pays de la Loire et Normandie</p>
+              <button class="btn-portfolio" data-pdf="image/Méthodologie_groupe_1.pdf">Voir le projet</button>
+            </div>
+          </div>
+          <div class="portfolio-content">
+            <p class="description">Diagnostic de la forêt du Parc Normandie Maine : Observatoire de la forêt</p>
+            <p class="author">Travail en groupe</p>
+            <p class="date"> Octobre 2023 - Mars 2024 </p>
+          </div>
+        </div>
+
+        <!-- Projet 2 -->
+        <div class="portfolio-item">
+          <div class="portfolio-image">
+            <img src="image/Pays du Mans.png" alt="Projet 2">
+            <div class="overlay">
+              <h3>Pays du Mans</h3>
+              <p>Le Mans</p>
+              <button class="btn-portfolio" data-pdf="image/Diagnostic_Territorial.pdf.pdf">Voir le projet</button>
+            </div>
+          </div>
+          <div class="portfolio-content">
+            <p class="description">Diagnostic territorial de l'attractivité du Pays du Mans.</p>
+            <p class="author">Djiby Diallo</p>
+            <p class="date">Janvier 2024 - février 2024</p>
+          </div>
+        </div>
+
+        <!-- Projet 3 -->
+        <div class="portfolio-item">
+          <div class="portfolio-image">
+            <img src="image/Rapport de stage.png" alt="Projet 3">
+            <div class="overlay">
+              <h3>Rapport de stage </h3>
+              <p>Département de la Sarthe</p>
+              <button class="btn-portfolio" data-pdf="image/Rapport version 2.pdf">Voir le projet</button>
+            </div>
+          </div>
+          <div class="portfolio-content">
+            <p class="description">Etude sur le logement des étudiants.</p>
+            <p class="author">Djiby Diallo</p>
+            <p class="date">Avril 2024 - Juillet 2024</p>
+          </div>
+        </div>
+
+        <!-- Projet 4 -->
+        <div class="portfolio-item">
+          <div class="portfolio-image">
+            <img src="image/Geomatique_terrain_Diallo_Djiby.png" alt="Observatoire de la forêt">
+            <div class="overlay">
+              <h3>Sortie de terrain en Ariège</h3>
+              <p>Mas d'Azil, Monts d'Olmes, Foix</p>
+              <button class="btn-portfolio" data-pdf="image/Ariege.pdf">Voir le projet</button>
+            </div>
+          </div>
+          <div class="portfolio-content">
+            <p class="description">Cartographie numérique et réalité du terrain : Approfondissemnt des traitement spatiaux à travers les SIG</p>
+            <p class="author">Djiby Diallo</p>
+            <p class="date"> Decembre 2024 - Mars 2025 </p>
+          </div>
+        </div>
+
+        <!-- Projet 5 -->
+        <div class="portfolio-item">
+          <div class="portfolio-image">
+            <img src="image/SQL.png" alt="Projet 2">
+            <div class="overlay">
+              <h3> Théorie et ingénierie des BDD</h3>
+              <p>Toulouse</p>
+              <button class="btn-portfolio" data-pdf="image/Cahier des Charges du Projet _SGBD.pdf">Voir le projet</button>
+            </div>
+          </div>
+          <div class="portfolio-content">
+            <p class="description">Système de Gestion et Analyse des Données Urbaines et Environnementales de la
+              métropole de Rennes .</p>
+            <p class="author">En binome</p>
+            <p class="date">Septembre 2024 - Décembre 2024</p>
+          </div>
+        </div>
+
+        <!-- Projet 6 -->
+        <div class="portfolio-item">
+          <div class="portfolio-image">
+            <img src="image/projet_arcgis_pro.png" alt="Projet 3">
+            <div class="overlay">
+              <h3>Sensibilité à l'érosion des sols </h3>
+              <p>Seine Maritime</p>
+              <button class="btn-portfolio" data-pdf="image/2025-ProjetSIG-DIALLO_Djiby.pdf">Voir le projet</button>
+            </div>
+          </div>
+          <div class="portfolio-content">
+            <p class="description">Evaluation de la sensibilité des sols à l'échelle régionale</p>
+            <p class="author">Djiby Diallo</p>
+            <p class="date">Novembre 2025 - Décembre 2025</p>
+          </div>
+        </div>
+
+        <!-- Projet 7 -->
+        <div class="portfolio-item">
+          <div class="portfolio-image">
+            <img src="image/Corse.png" alt="Observatoire de la forêt">
+            <div class="overlay">
+              <h3>Carte sur la Corse</h3>
+              <p>Corse</p>
+              <button class="btn-portfolio" data-pdf="image/Diallo_Djiby_Cartographie.pdf">Voir le projet</button>
+            </div>
+          </div>
+          <div class="portfolio-content">
+            <p class="description">Conception et description d’une cartographie statistique</p>
+            <p class="author">Djiby Diallo</p>
+            <p class="date"> Septembre 2024 - Novemebre 2024 </p>
+          </div>
+        </div>
+
+        <!-- Projet 8 -->
+        <div class="portfolio-item">
+          <div class="portfolio-image">
+            <img src="image/basket.png" alt="Projet 2">
+            <div class="overlay">
+              <h3>Projet cartographique</h3>
+              <p>Rennes</p>
+              <button class="btn-portfolio" data-pdf="image/DM BASKETBALL.pdf">Voir le projet</button>
+            </div>
+          </div>
+          <div class="portfolio-content">
+            <p class="description">Le basket du sport mondialisé au sport amateur</p>
+            <p class="author">Djiby Diallo</p>
+            <p class="date">Janvier 2023 - février 2023</p>
+          </div>
+        </div>
+
+        <!-- Projet 9 -->
+        <div class="portfolio-item">
+          <div class="portfolio-image">
+            <img src="image/Observatoire.png" alt="Projet 3">
+            <div class="overlay">
+              <h3>Observatoire du territoire </h3>
+              <p>Rennes</p>
+              <button class="btn-portfolio" data-pdf="image/Observatoire Ille-et-Vilaine.pdf">Voir le projet</button>
+            </div>
+          </div>
+          <div class="portfolio-content">
+            <p class="description">Concevoir et mettre en oeuvre un observatoire</p>
+            <p class="author">Trinôme</p>
+            <p class="date">Février 2024 - Mars 2024</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox pour afficher le PDF -->
+  <div id="pdf-lightbox" class="lightbox">
+    <div class="lightbox-content">
+      <span class="close-btn">&times;</span>
+      <iframe id="pdf-frame" src="" width="100%" height="500px"></iframe>
+    </div>
+  </div>
+
+  <!-- Section "Contact" -->
+  <section id="contact" class="contact-section">
+    <h2 class="section-title">CONTACTEZ-MOI</h2>
+    <p class="section-subtitle">
+        N’hésitez pas à me contacter via l’un des réseaux ci-dessous pour toute information complémentaire !
+    </p>
+
+    <div class="contact-icons">
+        <a href="https://www.linkedin.com/in/djiby-diallo-05a0842a8/" target="_blank">
+            <img src="image/linkedin.png" alt="LinkedIn">
+        </a>
+
+        <a href="https://github.com/diallodjiby" target="_blank">
+            <img src="image/Github.png" alt="GitHub">
+        </a>
+
+        <a href="mailto:diallodjiby1603@gmail.com">
+            <img src="image/Gmail.png" alt="Email">
+        </a>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-col">
+        <h3>Location</h3>
+        <p>Bordeaux, France</p>
+    </div>
+
+    <div class="footer-col">
+        <h3>Contact</h3>
+        <p>diallodjiby1603@gmail.com</p>
+    </div>
+
+    <div class="footer-col">
+        <h3>Follow</h3>
+        <div class="footer-socials">
+            <a href="https://www.linkedin.com/in/djiby-diallo-05a0842a8/"><img src="image/linkedin.png" alt=""></a>
+            <a href="https://github.com/diallodjiby"><img src="image/Github.png" alt=""></a>
+        </div>
+    </div>
+</footer>
+
+   
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2025 Djiby Diallo. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <!-- Lien vers le fichier JavaScript -->
+  <script src="app.js"></script>
+</body>
+</html>
